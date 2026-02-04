@@ -1,13 +1,13 @@
-import React from 'react';
+import React from "react";
 
-import FintechSVG from '../Assets/FintechSVG';
-import Resumo from '../Assets/icons/resumo.svg';
-import Vendas from '../Assets/icons/vendas.svg';
-import Configuracoes from '../Assets/icons/configuracoes.svg';
-import WebHooks from '../Assets/icons/WebHooks.svg';
-import Contato from '../Assets/icons/contato.svg';
-import Sair from '../Assets/icons/sair.svg';
-import { NavLink } from 'react-router-dom';
+import FintechSVG from "../Assets/FintechSVG";
+import Resumo from "../Assets/icons/resumo.svg";
+import Vendas from "../Assets/icons/vendas.svg";
+import Configuracoes from "../Assets/icons/configuracoes.svg";
+import WebHooks from "../Assets/icons/webhooks.svg";
+import Contato from "../Assets/icons/contato.svg";
+import Sair from "../Assets/icons/sair.svg";
+import { NavLink } from "react-router-dom";
 
 const SideNav = () => {
   return (
